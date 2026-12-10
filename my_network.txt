@@ -1,1 +1,33 @@
-PERSON Me Replace this file with YOUR network. See Section 10 of the assignment.
+PERSON Bob Guy who mostly hangs around
+PERSON Joe Guy who helps when asked
+PERSON Tim Guy who knows the way around
+PERSON Sam Guy who usually has snacks
+PERSON Dan Guy who fixes random stuff
+PERSON Mike Guy who likes being outside
+PERSON Rob Guy who talks a lot
+PERSON Dave Guy who is always late
+PERSON Matt Guy who is pretty chill
+PERSON Alex Girl who does whatever
+PERSON Chris Guy who likes the crew
+PERSON Mark Guy who handles the music
+PERSON John Guy who brings food
+PERSON Luke Guy who drives the group around
+PERSON Nick Guy who is usually busy
+PERSON Steve Guy who shows up sometimes
+
+FRIENDS Bob Joe
+FRIENDS Bob Tim
+FRIENDS Joe Sam
+FRIENDS Tim Sam
+FRIENDS Sam Dan
+FRIENDS Dan Mike
+FRIENDS Mike Rob
+FRIENDS Rob Dave
+FRIENDS Dave Matt
+FRIENDS Matt Alex
+FRIENDS Chris Mark
+FRIENDS Mark John
+FRIENDS John Luke
+FRIENDS Luke Nick
+FRIENDS Nick Steve
+FRIENDS Steve Chris

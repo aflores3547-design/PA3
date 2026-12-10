@@ -363,5 +363,29 @@ void Network::printStats() const {
 
 // EXTRA CREDIT. Replace the line below. See the assignment PDF, Section 9.
 void Network::hashReport() const {
-    std::cout << "Extra credit not done." << std::endl;
+    std::cout << "Names: " << index_.size() << std::endl;
+    std::cout << "Buckets: " << index_.bucket_count() << std::endl;
+    std::cout << "Load factor: " << index_.load_factor() << std::endl;
+    std::size_t longest = 0;
+    for (std::size_t bucket = 0; bucket < index_.bucket_count(); bucket++) {
+        std::size_t chainSize = index_.bucket_size(bucket);
+        if (chainSize == 0) {
+            continue;
+        }
+        std::cout << "Bucket " << bucket << ": ";
+        for (std::size_t j = 0; j < chainSize; j++) {
+            std::cout << "#";
+        }
+        for (int v = 0; v < graph_.numVertices(); v++) {
+            const std::string personName = people_[v]->getName();
+            if (index_.bucket(personName) == bucket) {
+                std::cout << " " << personName;
+            }
+        }
+        std::cout << std::endl;
+        if (chainSize > longest) {
+            longest = chainSize;
+        }
+    }
+    std::cout << "Longest chain: " << longest << std::endl;
 }
