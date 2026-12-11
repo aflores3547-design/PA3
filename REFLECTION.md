@@ -15,7 +15,7 @@ BFS finds the shortest path because it checks closer people first. DFS could fol
 
 4. Big O. With V people and E friendships, what is the Big O of one call to degreesOfSeparation? Your load looks up two names in index for every FRIENDS line. With P people and F friend ships, what is the Big O of load on average? What would it be if every name landed in the same bucket?
 
-One call to degrees of separation takes O(n). Loading takes O(n). If every name lands in the same hash bucket, it can take O(n^2).
+One call to degrees of separation takes O(V + E). Loading takes O(P + F). If every name lands in the same hash bucket, it can take O(P^2 + PF).
 
 
 5. Double pointers. adj is a Node<int>**. In PA2, choices the same about them, and what is different? Why is adj was a Scene<T>**. What is sized to capacity number of friendships?
